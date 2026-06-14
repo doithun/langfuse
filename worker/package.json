@@ -38,7 +38,7 @@
     "@opentelemetry/resource-detector-aws": "^1.6.2",
     "@opentelemetry/resource-detector-container": "^0.4.2",
     "@opentelemetry/resources": "^1.26.0",
-    "@opentelemetry/sdk-node": "^0.53.0",
+    "@opentelemetry/sdk-node": "^0.217.0",
     "@prisma/instrumentation": "^6.17.1",
     "backoff": "^2.5.0",
     "bullmq": "^5.34.10",
@@ -53,13 +53,13 @@
     "helmet": "^7.1.0",
     "ioredis": "^5.4.1",
     "jsonpath-plus": "10.3.0",
-    "kysely": "^0.27.4",
+    "kysely": "^0.28.17",
     "lodash": "^4.17.21",
     "pg": "^8.13.0",
     "posthog-node": "^5.8.4",
     "stripe": "^17.4.0",
     "tiktoken": "^1.0.20",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "zod": "^3.25.62"
   },
   "devDependencies": {
@@ -84,7 +84,7 @@
     "tsc-watch": "^6.2.0",
     "tsx": "^4.20.5",
     "typescript": "^5.7.2",
-    "vitest": "^3.2.4",
+    "vitest": "^3.2.6",
     "wait-for-expect": "^3.0.2"
   }
 }
